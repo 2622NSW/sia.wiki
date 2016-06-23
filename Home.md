@@ -2,5 +2,5 @@ This is the **welcome page** for the sport informatics anad analytics GitHub rep
 
 At present, the repository has:
 
-A README file
-A csv file of AFL data
+* A README file
+* A csv file of AFL data
